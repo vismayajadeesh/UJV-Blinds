@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UJV BLINDS</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+        integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+        <script src="https://unpkg.com/phosphor-icons"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="nav-bar">
+        <h1>UJV BLINDS</h1>
+
+        <div class="nav-elem">
+            
+            
+            <div class="search">
+                <input type="text" class="search-box" placeholder="Search...">
+                <button class="search-btn"><i class="ph-magnifying-glass-bold"></i></button>
+                <button class="close-btn"><i class="ph-x-bold"></i></button>
+              </div>
+            <div class="nav-home" >
+                <i class="fa-solid fa-house"></i>
+            </div>
+           
+
+            <div class="nav-heart" title="Favorites: None">
+                <div class="favorites">
+                    <a href="fav.html"target="blank" class="heart-icon-fav" title="Favorites">
+                    <i class="fa-solid fa-heart"></i></a>
+                <span class="favorites-count">0</span>
+            </div>
+            </div>
+
+            <div class="nav-cart">
+                <i class="fa-solid fa-cart-shopping"></i>
+            </div>
+
+            
+        </div>
+    </div>
+
+    <div class="types">
+        <h4>TOUCH OF ELEGANCE TO YOUR SPACE.</h4>
+    </div>
+
+    <section class="container">
+        <div class="slider-wrapper">
+            <div class="slider">
+                <img id="slide-1" src="images/pvc-cover.jpeg" alt="image 1" />
+                <img id="slide-2" src="images/curtain.jpg" alt="image 2" />
+                <img id="silde-3" src="images/cover-page-pvc.jpg" alt="image 3" />
+            </div>
+            <div class="slider-nav">
+                <a href="#slide-1"></a>
+                <a href="#slide-2"></a>
+                <a href="#slide-3"></a>
+
+            </div>
+        </div>
+    </section>
+    <br>
+    <br>
+    <h1>PVC BLINDS</h1>
+    <div id="pvc-blinds" class="pvc-blinds">
+        <div class="imag1" data-id="item1">
+            <div id="content1">
+                <img src="images/IMG-20240924-WA0025.jpg" />
+            </div>
+            <h5>TITLE: SHADE CARD</h5>
+            <H5>PRICE: ₹220/SQFT</H5>
+            <div class="pic-items">
+                <div class="heart"  data-id="1">
+                    <i class="fa-solid fa-heart"></i>
+                </div>
+                <div class="cart">
+                    <button onclick="addToCart('SHADE CARD', 220.00)">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+        <div class="imag2" data-id="item2">
+            <div id="content2">
+                <img src="images/brown-pvc.jpeg" />
+            </div>
+            <h5>TITLE: LIGHT BROWN & BLACK THREAD</h5>
+            <H5>PRICE: ₹225/SQFT</H5>
+            <div class="pic-items">
+                <div class="heart"  data-id="2">
+                    <i class="fa-solid fa-heart"></i>
+                </div>
+                <div class="cart">
+                    <button onclick="addToCart('LIGHT BROWN & BLACK THREAD', 225.00)">Add to Cart</button>
+                </div>
+            </div>
+
+        </div>
+        <div class="imag3" data-id="item3">
+            <div id="content3">
+                <img src="images/pvc-grey.jpeg" />
+            </div>
+            <h5>TITLE: GREY WITH BLACK THREAD</h5>
+            <H5>PRICE: ₹220/SQFT</H5>
+            <div class="pic-items">
+                <div class="heart">
+                    <i class="fa-solid fa-heart"></i>
+                </div>
+                <div class="cart">
+                    <button onclick="addToCart('GREY WITH BLACK THREAD', 220.00)">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+        <div class="imag4" data-id="item1">
+            <div id="content4">
+                <img src="images/IMG-20240924-WA0004.jpg" />
+            </div>
+            <h5>TITLE: DARK-BROWN & WHITE THREAD</h5>
+            <H5>PRICE: ₹200/SQFT</H5>
+            <div class="pic-items">
+                <div class="heart">
+                    <i class="fa-solid fa-heart"></i>
+                </div>
+                <div class="cart">
+                    <button onclick="addToCart('DARK-BROWN & WHITE THREAD', 200.00)">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <h1>ZEBRA BLINDS</h1>
+    <div id="zebra-blinds" class="zebra-blinds">
+        <div class="image1">
+            <div id="contents1">
+                <img src="images/zebra-beige.jpeg" />
+            </div>
+            <h5>TITLE: YELLOW & WHITE SHADE</h5>
+            <H5>PRICE: ₹300/SQFT</H5>
+            <div class="pic-items">
+                <div class="heart">
+                    <i class="fa-solid fa-heart"></i>
+                </div>
+                <div class="cart">
+                    <button onclick="addToCart('YELLOW & WHITE SHADE', 300.00)">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+        <div class="image2">
+            <div id="contents2">
+                <img src="images/zebra-brown.jpeg" />
+            </div>
+            <h5>TITLE: BROWN & LIGHT BROWN</h5>
+            <H5>PRICE: ₹280/SQFT</H5>
+            <div class="pic-items">
+                <div class="heart">
+                    <i class="fa-solid fa-heart"></i>
+                </div>
+                <div class="cart">
+                    <button onclick="addToCart('BROWN & LIGHT BROWN', 280.00)">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+        <div class="image3">
+            <div id="contents3">
+                <img src="images/zebra-grey.jpeg" />
+            </div>
+            <h5>TITLE: GREY & WHITE SHADE</h5>
+            <H5>PRICE: ₹330/SQFT</H5>
+            <div class="pic-items">
+                <div class="heart">
+                    <i class="fa-solid fa-heart"></i>
+                </div>
+                <div class="cart">
+                    <button onclick="addToCart('GREY & WHITE SHADE', 330.00)">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+        <div class="image4">
+            <div id="contents4">
+                <img src="images/zebra-white.jpeg" />
+            </div>
+            <h5>TITLE: WHITE SHADE</h5>
+            <H5>PRICE: ₹295/SQFT</H5>
+            <div class="pic-items">
+                <div class="heart">
+                    <i class="fa-solid fa-heart"></i>
+                </div>
+                <div class="cart">
+                    <button onclick="addToCart('WHITE SHADE', 295.00)">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <h1>ROLLER BLINDS</h1>
+    <div id="roller-blinds" class="roller-blinds">
+        <div class="imagee1">
+            <div id="contentss1">
+                <img src="images/roller-1.jpeg" />
+            </div>
+            <h5>TITLE: BLUE & WHITE PRINTED</h5>
+            <H5>PRICE: ₹300/SQFT</H5>
+            <div class="pic-items">
+                <div class="heart">
+                    <i class="fa-solid fa-heart"></i>
+                </div>
+                <div class="cart">
+                    <button onclick="addToCart('BLUE & WHITE PRINTED', 300.00)">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+        <div class="imagee2">
+            <div id="contentss2">
+                <img src="images/roller-2.jpeg" />
+            </div>
+            <h5>TITLE: BLACK LEAF PRINTED</h5>
+            <H5>PRICE: ₹350/SQFT</H5>
+            <div class="pic-items">
+                <div class="heart">
+                    <i class="fa-solid fa-heart"></i>
+                </div>
+                <div class="cart">
+                    <button onclick="addToCart('BLACK LEAF PRINTED', 350.00)">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+        <div class="imagee3">
+            <div id="contentss3">
+                <img src="images/roller-3.jpeg" />
+            </div>
+            <h5>TITLE: COLOURFUL PRINTED PATTEN</h5>
+            <H5>PRICE: ₹325/SQFT</H5>
+            <div class="pic-items">
+                <div class="heart">
+                    <i class="fa-solid fa-heart"></i>
+                </div>
+                <div class="cart">
+                    <button onclick="addToCart('COLOURFUL PRINTED PATTEN', 325.00)">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+        <div class="imagee4">
+            <div id="contentss4">
+                <img src="images/roller-4.jpeg" />
+            </div>
+            <h5>TITLE: OLIVE GREEN</h5>
+            <H5>PRICE: ₹280/SQFT</H5>
+            <div class="pic-items">
+                <div class="heart">
+                    <i class="fa-solid fa-heart"></i>
+                </div>
+                <div class="cart">
+                    <button onclick="addToCart('OLIVE GREEN', 280.00)">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <h1>ROMAN BLINDS</h1>
+    <div id="roman-blinds" class="roman-blinds">
+        <div class="roman-image1">
+            <div id="rb-image1">
+                <img src="images/roman1.jpeg" />
+            </div>
+            <h5>TITLE: OMBRE ORANGE</h5>
+            <H5>PRICE: ₹400/SQFT</H5>
+            <div class="pic-items">
+                <div class="heart">
+                    <i class="fa-solid fa-heart"></i>
+                </div>
+                <div class="cart">
+                    <button onclick="addToCart('OMBRE ORANGE', 400.00)">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+        <div class="roman-image2">
+            <div id="rb-image2">
+                <img src="images/roman2.jpeg" />
+            </div>
+            <h5>TITLE: GREEN PRINTED</h5>
+            <H5>PRICE: ₹450/SQFT</H5>
+            <div class="pic-items">
+                <div class="heart">
+                    <i class="fa-solid fa-heart"></i>
+                </div>
+                <div class="cart">
+                    <button onclick="addToCart('GREEN PRINTED', 450.00)">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+        <div class="roman-image3">
+            <div id="rb-image3">
+                <img src="images/roman3.jpeg" />
+            </div>
+            <h5>TITLE: GREY </h5>
+            <H5>PRICE: ₹400/SQFT</H5>
+            <div class="pic-items">
+                <div class="heart">
+                    <i class="fa-solid fa-heart"></i>
+                </div>
+                <div class="cart">
+                    <button onclick="addToCart('GREY', 400.00)">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+        <div class="roman-image4">
+            <div id="rb-image4">
+                <img src="images/roman4.jpeg" />
+            </div>
+            <h5>TITLE: CREAM/BEIGE </h5>
+            <H5>PRICE: ₹400/SQFT</H5>
+            <div class="pic-items">
+                <div class="heart">
+                    <i class="fa-solid fa-heart"></i>
+                </div>
+                <div class="cart">
+                    <button onclick="addToCart('CREAM/BEIGE', 400.00)">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="cart-container">
+        <h1 class="cart-heading">YOUR CART</h1>
+        <div id="cart">
+          <p class="cart-header">Cart is empty</p>
+        </div>
+        <div class="cart-total" id="cartTotal"><h2>Total: ₹0.00</h2></div>
+      </div>
+
+    <footer>
+        <div class="row">
+            <div class="col">
+                <p>UJV BLINDS was established in 2019 and was founded by M.Jagadeesh . </p>
+            </div>
+
+            <div class="col">
+                <h3>SHOP</h3>
+                <p>BLINDS</p>
+                <br>
+                <p>CURTAINS</p>
+                <br>
+                <p>RAW MATERIALS</p>
+            </div>
+
+            <div class="col">
+                <h3>LINKS</h3>
+                <ul>
+                    <li><a href="">Home</a></li>
+                    <li><a href="">Services</a></li>
+                    <li><a href="">About Us</a></li>
+                    <li><a href="">Features</a></li>
+                    <li><a href="">Contact</a></li>
+                </ul>
+            </div>
+            <div class="col">
+                <h3>NEWSLETTER</h3>
+                <form>
+                    <i class="fa-solid fa-envelope"></i>
+                    <input type="email" placeholder="Enter your email" required>
+                    <button type="submit"><i class="fa-solid fa-arrow-right"></i></button>
+                </form>
+                <div class="social-icons">
+                    <i class="fa-brands fa-facebook"></i>
+                    <i class="fa-brands fa-twitter"></i>
+                    <i class="fa-brands fa-whatsapp"></i>
+                    <i class="fa-brands fa-pinterest"></i>
+
+                </div>
+            </div>
+        </div>
+        <hr>
+        <p class="copyright">UJV BLINDS © 2019 - All Rights Reserved</p>
+    </footer>
+
+
+    <script src="app.js" defer></script>
+</body>
+
+</html>
